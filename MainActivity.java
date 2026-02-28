@@ -21,7 +21,7 @@ public class MainActivity extends AppCompatActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        EdgeToEdge.enable(this);
+        setContentView(R.layout.activity_main);
         phone = (Button)findViewById(R.id.b1);
         sms = (Button) findViewById(R.id.b2);
         website = (Button) findViewById(R.id.b3);
@@ -37,7 +37,7 @@ public class MainActivity extends AppCompatActivity {
             @Override
             public void onClick(View v) {
                 i.setAction(Intent.ACTION_VIEW);
-                i.setData(Uri.parse("sms:9505061025"));
+                i.setData(Uri.parse("sms:9553601203"));
                 startActivity(i);
             }
         });
@@ -45,7 +45,7 @@ public class MainActivity extends AppCompatActivity {
             @Override
             public void onClick(View v) {
                 i.setAction(Intent.ACTION_VIEW);
-                i.setData(Uri.parse("https://in.linkedin.com/in/sathish-kumar-reddy-potlapati-0464021b4"));
+                i.setData(Uri.parse("https://scholar.google.com/citations?user=iTD1dnAAAAAJ&hl=en"));
                 startActivity(i);
 
             }
